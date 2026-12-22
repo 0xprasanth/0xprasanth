@@ -1,5 +1,5 @@
 
-![Header](./icons/github-header-image.png)
+![Header](./icons/fe-banner.png)
 
   <a class="display:flex;align-items:center;justify-content:center;" href="https://[your-portfolio-link]">
     <img src="https://img.shields.io/badge/Portfolio-543DE0?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio" style="height:22px;">
@@ -72,7 +72,7 @@ I am a passionate Fullstack Developer with a strong foundation in both frontend 
   <!-- GitHub Streak -->
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=0xprasanth&theme=tokyonight&hide_border=false" alt="GitHub Streak" style="padding:10px;" />
   <!-- GitHub graph -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=0xprasanth&theme=tokyo-night" alt="GitHub graph" style="padding:10px;" />
+  <!-- <img src="https://github-readme-activity-graph.vercel.app/graph?username=0xprasanth&theme=tokyo-night" alt="GitHub graph" style="padding:10px;" /> -->
 </div>
 
 
