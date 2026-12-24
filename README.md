@@ -1,4 +1,6 @@
-[![Prasanth A R, Frontend Engineer. Visit my interactive 3D workspace.](assets/banner/fe-banner.png)](https://arprasanth.vercel.app/immersive)
+<a href="https://arprasanth.vercel.app/immersive">
+  <img src="assets/banner/fe-banner.png" width="100%" alt="Prasanth A R, Frontend Engineer. Visit my interactive 3D workspace.">
+</a>
 
 <p align="center">
   <a href="https://arprasanth.vercel.app/"><strong>Portfolio</strong></a> ·
