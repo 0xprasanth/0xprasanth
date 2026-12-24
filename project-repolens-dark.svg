@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="264" viewBox="0 0 260 264"
+ font-family="system-ui, sans-serif" fill="#f4f8ff" font-weight="500">
+<title>RepoLens</title>
+<desc>Explore a codebase offline with a reading guide and an interactive import map.</desc>
+<defs>
+ <linearGradient id="paper" x2="1" y2="1"><stop stop-color="#0e1930"/><stop offset="1" stop-color="#101f3c"/></linearGradient>
+ <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+  <circle cx="4" cy="3" r="1" fill="#263955"/>
+ </pattern>
+</defs>
+<rect x=".5" y=".5" width="259" height="257" rx="16" fill="url(#paper)" stroke="#263955"/>
+<rect x="14" y="10" width="232" height="72" fill="url(#dots)"/>
+<g fill="none" stroke="#b4c6e1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+
+<path d="M31 45H65C82 45 76 24 94 24H130V66H94C76 66 82 45 65 45
+         M130 45H168C186 45 178 24 198 24H222M168 45C186 45 178 66 198 66H222"/>
+<path stroke="#ff913e" d="M31 45H168C186 45 178 24 198 24H222"/>
+<g fill="#0e1930">
+ <circle cx="95" cy="24" r="5"/><circle cx="95" cy="66" r="5"/>
+ <circle cx="222" cy="66" r="5"/>
+ <g stroke="#ff913e"><circle cx="31" cy="45" r="6"/><circle cx="222" cy="24" r="6"/></g>
+</g>
+<circle cx="130" cy="45" r="21" fill="#0e1930" stroke="#ff913e"/>
+<path d="M120 40L115 45L120 50M140 40L145 45L140 50M133 36L127 54" stroke="#ff913e"/>
+</g>
+<text x="18" y="113" font-weight="750" font-size="22">RepoLens</text>
+<g font-size="14" font-weight="400"><text x="18" y="139">Explore a codebase offline</text><text x="18" y="158">with a reading guide and an</text><text x="18" y="177">interactive import map.</text></g>
+<text x="18" y="203" font-size="13" font-weight="600" fill="#ff913e">TypeScript · Node.js</text>
+<path d="M18 218H242" stroke="#263955"/>
+<text x="18" y="241" font-size="13" fill="#b4c6e1">npm v0.1.1 · 443 downloads/mo</text>
+</svg>

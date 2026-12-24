@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="264" viewBox="0 0 260 264"
+ font-family="system-ui, sans-serif" fill="#10203b" font-weight="500">
+<title>ProjectMind</title>
+<desc>Search past decisions and resume unfinished tasks with your coding agent.</desc>
+<defs>
+ <linearGradient id="paper" x2="1" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#f2f7ff"/></linearGradient>
+ <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+  <circle cx="4" cy="3" r="1" fill="#dce6f3"/>
+ </pattern>
+</defs>
+<rect x=".5" y=".5" width="259" height="257" rx="16" fill="url(#paper)" stroke="#dce6f3"/>
+<rect x="14" y="10" width="232" height="72" fill="url(#dots)"/>
+<g fill="none" stroke="#455c79" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+
+<path d="M28 35h34M41 45h21M23 55h39M180 35h40M180 45h56M180 55h24" stroke="#dce6f3" stroke-width="4"/>
+<rect x="61" y="27" width="119" height="38" rx="6" fill="#ffffff" stroke="#dce6f3"/>
+<rect x="74" y="21" width="95" height="50" rx="6" fill="#ffffff"/>
+<path d="M87 34h36M87 46h51M87 58h26" stroke-width="3"/>
+<g stroke="#bb4800" stroke-width="4">
+ <circle cx="155" cy="42" r="19" fill="#ffffff"/>
+ <path d="M169 56l15 15"/><path stroke-width="3" d="M146 36h13M146 42h18M146 48h9"/>
+</g>
+</g>
+<text x="18" y="113" font-weight="750" font-size="22">ProjectMind</text>
+<g font-size="14" font-weight="400"><text x="18" y="139">Search past decisions and</text><text x="18" y="158">resume unfinished tasks with</text><text x="18" y="177">your coding agent.</text></g>
+<text x="18" y="203" font-size="13" font-weight="600" fill="#bb4800">TypeScript · SQLite · MCP</text>
+<path d="M18 218H242" stroke="#dce6f3"/>
+<text x="18" y="241" font-size="13" fill="#455c79">Updated Dec 16, 2026</text>
+</svg>
