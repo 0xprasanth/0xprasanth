@@ -10,15 +10,30 @@
   <a href="https://leetcode.com/u/prasanthtech12/">LeetCode</a>
 </p>
 
-
-
 ### <img src="assets/dividers/accent.svg" alt="" align="center"> Featured projects
 
-| Project | What you can do |
-| --- | --- |
-| **[RepoLens](https://github.com/0xprasanth/devkit-mcp/tree/main/packages/repolens)**<br><sub>[Website](https://repolens-cli.vercel.app/) · [npm](https://www.npmjs.com/package/@arp08/repolens)</sub> | Explore a codebase offline with a reading guide and an interactive map of its imports.<br><sub>TypeScript · Node.js</sub> |
-| **[JOBTRAC](https://github.com/0xprasanth/jobtrac)**<br><sub>[Open the app](https://jobtrac-one.vercel.app/)</sub> | Track job applications and see which résumé versions led to interviews.<br><sub>React · Vite · Supabase</sub> |
-| **[ProjectMind](https://github.com/0xprasanth/devkit-mcp/tree/main/packages/projectmind)** | Search past decisions and pick up unfinished tasks with your coding agent.<br><sub>TypeScript · SQLite · MCP</sub> |
+<!-- featured-projects -->
+<p align="center">
+  <a href="https://github.com/0xprasanth/devkit-mcp/tree/main/packages/repolens"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/0xprasanth/0xprasanth/output/project-repolens-dark.svg">
+    <img width="260" alt="RepoLens. Explore a codebase offline with a reading guide and an interactive import map. TypeScript, Node.js." src="https://raw.githubusercontent.com/0xprasanth/0xprasanth/output/project-repolens-light.svg">
+  </picture></a>
+  <a href="https://github.com/0xprasanth/jobtrac"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/0xprasanth/0xprasanth/output/project-jobtrac-dark.svg">
+    <img width="260" alt="JOBTRAC. Track job applications and see which résumé versions led to interviews. React, Vite, Supabase." src="https://raw.githubusercontent.com/0xprasanth/0xprasanth/output/project-jobtrac-light.svg">
+  </picture></a>
+  <a href="https://github.com/0xprasanth/devkit-mcp/tree/main/packages/projectmind"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/0xprasanth/0xprasanth/output/project-projectmind-dark.svg">
+    <img width="260" alt="ProjectMind. Search past decisions and resume unfinished tasks with your coding agent. TypeScript, SQLite, MCP." src="https://raw.githubusercontent.com/0xprasanth/0xprasanth/output/project-projectmind-light.svg">
+  </picture></a>
+</p>
+
+<p align="center">
+  <a href="https://repolens-cli.vercel.app/">RepoLens website</a> ·
+  <a href="https://www.npmjs.com/package/@arp08/repolens">RepoLens on npm</a> ·
+  <a href="https://jobtrac-one.vercel.app/">JOBTRAC website</a>
+</p>
+<!-- /featured-projects -->
 
 ### <img src="assets/dividers/accent.svg" alt="" align="center"> Tech stack
 

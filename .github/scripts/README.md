@@ -20,3 +20,23 @@ python3 -B .github/scripts/activity.py 0xprasanth /tmp/profile-preview
 ```
 
 Open `activity-dark.svg` or `activity-light.svg` in the preview directory. A personal token can see different activity than the workflow token. Keep local previews out of the public branch.
+
+## Featured projects
+
+Edit [projects.json](../../projects.json) to choose the cards and their order. Give each card a unique lowercase `id`, a `name`, a short `description`, a `stack` array, and an `owner/repo` value in `repo`. Optional fields include the directory on `main` in `path`, an HTTPS `website`, and the published package name in `npm`.
+
+Regenerate the links and alt text after editing the list. Commit both `projects.json` and `README.md`. The workflow checks that they agree.
+
+```sh
+python3 -B .github/scripts/projects.py --update-readme
+python3 -B -m unittest discover -s .github/scripts
+```
+
+To preview the SVGs with public data, run `python3 -B .github/scripts/projects.py /tmp/profile-preview`. Open the light and dark files for each project. Keep descriptions within three lines at card width.
+
+The activity workflow publishes both themes to the `output` branch. Each card links to its source. Website and npm links sit below the cards.
+
+- Packages show the latest npm version and downloads for the past month.
+- A project with a `path` and no available npm data shows the last commit date for that directory. This keeps unrelated changes in a shared repository off the card.
+- Standalone repositories show the latest GitHub release and nonzero star and fork counts. If both counts are zero, the card shows the last push date.
+- If a service fails, the card still shows the project description and stack.

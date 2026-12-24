@@ -23,11 +23,19 @@ jobs:
         with:
           persist-credentials: false
 
+      - name: Test profile generators and check README links
+        run: python3 -B -m unittest discover -s .github/scripts
+
       - name: Collect profile and render dashboard
         env:
           GH_TOKEN: ${{ github.token }}
           OWNER: ${{ github.repository_owner }}
         run: python3 .github/scripts/activity.py "$OWNER" dist
+
+      - name: Render featured project cards
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/scripts/projects.py dist
 
       - name: Generate light and dark contribution snakes
         uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
@@ -45,6 +53,7 @@ jobs:
           path: |
             dist/activity.json
             dist/activity-*.svg
+            dist/project-*.svg
             dist/github-contribution-grid-snake*.svg
             dist/history/*.json
           if-no-files-found: error
@@ -70,7 +79,7 @@ jobs:
           path: published
           fetch-depth: 1
 
-      - name: Publish dashboard, snapshots and snakes together
+      - name: Publish dashboard, project cards, snapshots and snakes together
         shell: bash
         run: |
           cd dist
@@ -81,6 +90,18 @@ jobs:
           fi
           files=(activity.json activity-{light,dark}.svg
                  github-contribution-grid-snake{,-dark}.svg "${snapshots[0]}")
+          for card in project-*.svg; do
+            if [[ ! $card =~ ^project-[a-z0-9-]+-(light|dark)\.svg$ ]]; then
+              echo "Missing or invalid project card" >&2
+              exit 1
+            fi
+            base=${card%-*}
+            if [[ ! -f $base-light.svg || ! -f $base-dark.svg ]]; then
+              echo "Incomplete project card pair: $base" >&2
+              exit 1
+            fi
+            files+=("$card")
+          done
           if [[ -L history || -L ../published/history ]]; then
             echo "Refusing to publish through a history symlink" >&2
             exit 1
