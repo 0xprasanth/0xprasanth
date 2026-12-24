@@ -15,12 +15,16 @@ def short(value, limit):
     return value
 
 
-def render(data, photo, theme):
-    dark = theme == "dark"
-    bg, end, ink, muted, line, accent = (
-        ("#0e1930", "#101f3c", "#f4f8ff", "#b4c6e1", "#263955", "#ff913e") if dark else
+def palette(theme):
+    return (
+        ("#0e1930", "#101f3c", "#f4f8ff", "#b4c6e1", "#263955", "#ff913e") if theme == "dark" else
         ("#ffffff", "#f2f7ff", "#10203b", "#455c79", "#dce6f3", "#bb4800")
     )
+
+
+def render(data, photo, theme):
+    dark = theme == "dark"
+    bg, end, ink, muted, line, accent = palette(theme)
     ramp = [line, "#915637", "#ca6832", "#ff8937", "#ffcb76"] if dark else [
         line, "#ffd6ab", "#ffa15d", "#f26614", "#ad3800"]
     colors = ["#669dff", "#36bcb1", "#ff943d", "#ac85f7", "#8695ac"]

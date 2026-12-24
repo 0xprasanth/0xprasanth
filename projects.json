@@ -1,0 +1,28 @@
+[
+  {
+    "id": "repolens",
+    "name": "RepoLens",
+    "description": "Explore a codebase offline with a reading guide and an interactive import map.",
+    "stack": ["TypeScript", "Node.js"],
+    "repo": "0xprasanth/devkit-mcp",
+    "path": "packages/repolens",
+    "website": "https://repolens-cli.vercel.app/",
+    "npm": "@arp08/repolens"
+  },
+  {
+    "id": "jobtrac",
+    "name": "JOBTRAC",
+    "description": "Track job applications and see which résumé versions led to interviews.",
+    "stack": ["React", "Vite", "Supabase"],
+    "repo": "0xprasanth/jobtrac",
+    "website": "https://jobtrac-one.vercel.app/"
+  },
+  {
+    "id": "projectmind",
+    "name": "ProjectMind",
+    "description": "Search past decisions and resume unfinished tasks with your coding agent.",
+    "stack": ["TypeScript", "SQLite", "MCP"],
+    "repo": "0xprasanth/devkit-mcp",
+    "path": "packages/projectmind"
+  }
+]
