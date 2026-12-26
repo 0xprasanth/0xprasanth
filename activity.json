@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "profile": {
     "login": "0xprasanth",
     "name": "Prasanth A R",
@@ -14,16 +14,16 @@
     ]
   },
   "stars": 3,
-  "pullRequests": 29,
+  "pullRequests": 31,
   "issues": 6,
-  "commits": 117,
+  "commits": 127,
   "commitRepositories": 13,
-  "contributions": 187,
-  "activeDays": 32,
-  "currentStreak": 2,
+  "contributions": 208,
+  "activeDays": 33,
+  "currentStreak": 3,
   "longestStreak": 7,
   "consistency": {
-    "score": 61,
+    "score": 63,
     "grade": "C",
     "goalDays": 52
   },
@@ -32,19 +32,18 @@
     "TypeScript": 808989,
     "CSS": 125173,
     "HTML": 118706,
-    "Other": 390101
+    "Other": 424578
   },
   "weekdayCounts": [
     19,
     16,
     10,
     68,
-    38,
-    9,
+    42,
+    26,
     27
   ],
   "calendar": {
-    "2025-12-26": 0,
     "2025-12-27": 0,
     "2025-12-28": 1,
     "2025-12-29": 0,
@@ -408,6 +407,7 @@
     "2026-12-22": 4,
     "2026-12-23": 0,
     "2026-12-24": 16,
-    "2026-12-25": 13
+    "2026-12-25": 17,
+    "2026-12-26": 17
   }
 }
