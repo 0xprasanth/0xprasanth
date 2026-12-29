@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-29",
   "profile": {
     "login": "0xprasanth",
     "name": "Prasanth A R",
@@ -16,14 +16,14 @@
   "stars": 3,
   "pullRequests": 31,
   "issues": 6,
-  "commits": 127,
-  "commitRepositories": 13,
-  "contributions": 208,
-  "activeDays": 33,
-  "currentStreak": 3,
+  "commits": 126,
+  "commitRepositories": 12,
+  "contributions": 207,
+  "activeDays": 32,
+  "currentStreak": 0,
   "longestStreak": 7,
   "consistency": {
-    "score": 63,
+    "score": 61,
     "grade": "C",
     "goalDays": 52
   },
@@ -41,11 +41,9 @@
     68,
     42,
     26,
-    27
+    26
   ],
   "calendar": {
-    "2025-12-28": 1,
-    "2025-12-29": 0,
     "2025-12-30": 0,
     "2025-12-31": 0,
     "2026-01-01": 0,
@@ -408,6 +406,8 @@
     "2026-12-24": 16,
     "2026-12-25": 17,
     "2026-12-26": 17,
-    "2026-12-27": 0
+    "2026-12-27": 0,
+    "2026-12-28": 0,
+    "2026-12-29": 0
   }
 }
