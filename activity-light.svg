@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
  width="864" height="652" viewBox="0 0 864 652" font-family="system-ui, sans-serif">
-<title>0xprasanth · GitHub activity through 2026-12-31</title>
+<title>0xprasanth · GitHub activity through 2027-01-01</title>
 <defs>
  <linearGradient id="paper" x2="1" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#f2f7ff"/></linearGradient>
  <clipPath id="avatar"><circle cx="65" cy="62" r="34"/></clipPath>
@@ -38,7 +38,6 @@
 <text x="32" y="259" font-size="20" fill="#10203b" font-weight="700" text-anchor="start">207 contributions</text>
 <text x="832" y="258" font-size="15" fill="#455c79" font-weight="600" text-anchor="end">Current streak  0d     /     Longest  7d</text>
 <text x="39" y="289" font-size="13" fill="#455c79" font-weight="500" text-anchor="start">Jan</text>
-<rect x="39" y="345" width="12.00" height="12" rx="3" fill="#dce6f3"/>
 <rect x="39" y="360" width="12.00" height="12" rx="3" fill="#dce6f3"/>
 <rect x="39" y="375" width="12.00" height="12" rx="3" fill="#dce6f3"/>
 <rect x="39" y="390" width="12.00" height="12" rx="3" fill="#dce6f3"/>
@@ -414,7 +413,8 @@
 <rect x="819" y="315" width="12.00" height="12" rx="3" fill="#dce6f3"/>
 <rect x="819" y="330" width="12.00" height="12" rx="3" fill="#dce6f3"/>
 <rect x="819" y="345" width="12.00" height="12" rx="3" fill="#dce6f3"/>
-<rect class="today" x="819" y="345" width="12" height="12" rx="3" fill="none" stroke="#bb4800" stroke-width="1.5"/>
+<rect x="819" y="360" width="12.00" height="12" rx="3" fill="#dce6f3"/>
+<rect class="today" x="819" y="360" width="12" height="12" rx="3" fill="none" stroke="#bb4800" stroke-width="1.5"/>
 <text x="32" y="459" font-size="17" fill="#10203b" font-weight="700" text-anchor="start">Contributions by weekday</text>
 <text x="468" y="459" font-size="17" fill="#10203b" font-weight="700" text-anchor="start">Languages by code size</text>
 <rect x="37" y="536" width="30.00" height="14" rx="3" fill="#669dff"/>
@@ -459,7 +459,7 @@
 <text x="485" y="569" font-size="14" fill="#10203b" font-weight="500" text-anchor="start">Other</text>
 <text x="638" y="569" font-size="14" fill="#455c79" font-weight="500" text-anchor="end">2.6%</text>
 <rect x="30" y="598" width="804.00" height="1" rx="0.5" fill="#dce6f3"/>
-<text x="32" y="631" font-size="13" fill="#455c79" font-weight="500" text-anchor="start">Last 365 days through 31 Dec 2026  ·  Stars, PRs and issues are all-time</text>
+<text x="32" y="631" font-size="13" fill="#455c79" font-weight="500" text-anchor="start">Last 365 days through 01 Jan 2027  ·  Stars, PRs and issues are all-time</text>
 <text x="674" y="631" font-size="13" fill="#455c79" font-weight="500" text-anchor="start">Less</text>
 <rect x="711" y="620" width="12.00" height="12" rx="3" fill="#dce6f3"/>
 <rect x="727" y="620" width="12.00" height="12" rx="3" fill="#ffd6ab"/>
